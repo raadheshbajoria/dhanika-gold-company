@@ -1,0 +1,2 @@
+ALTER TABLE public.branches ADD COLUMN opening_hours text NOT NULL DEFAULT '';
+COMMENT ON COLUMN public.branches.opening_hours IS 'Opening hours shown on the Our Office page; empty until the owner enters them.';
